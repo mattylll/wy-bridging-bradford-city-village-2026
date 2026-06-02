@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://west-yorkshire-pipeline-2026-nhajt.ondigitalocean.app/sitemap.xml
